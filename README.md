@@ -27,6 +27,75 @@ A lightweight, privacy-focused Android application that automatically blocks SMS
 
 **Note**: No `INTERNET` permission - the app works completely offline.
 
+---
+
+## 🛡️ How SMS Blocking Works
+
+### The Core Prevention Mechanism
+
+**1. BroadcastReceiver with Highest Priority**
+```kotlin
+// In AndroidManifest.xml
+<receiver android:name=".receiver.SmsReceiver">
+    <intent-filter android:priority="999">  <!-- Highest priority! -->
+        <action android:name="android.provider.Telephony.SMS_RECEIVED"/>
+    </intent-filter>
+</receiver>
+```
+This ensures our app receives SMS **before** any other app.
+
+**2. Block Unknown Senders Logic** (SmsReceiver.kt)
+```kotlin
+// Check if sender is in contacts
+if (!ContactsHelper.isNumberInContacts(context, senderNumber)) {
+    // Not in contacts - BLOCK IT!
+    abortBroadcast()  // Prevents SMS from reaching inbox
+    repository.logBlockedMessage(senderNumber)  // Log for history
+}
+```
+
+**3. Contact Lookup** (ContactsHelper.kt)
+```kotlin
+// Query Android's contact database
+val cursor = context.contentResolver.query(
+    ContactsContract.PhoneLookup.CONTENT_FILTER_URI,
+    null,
+    normalizedNumber,  // The sender's phone number
+    null, null
+)
+return cursor?.count > 0  // True if found in contacts
+```
+
+### Key Prevention Techniques
+
+| Technique | Purpose |
+|-----------|---------|
+| **Priority 999** | Intercept SMS before other apps |
+| **`abortBroadcast()`** | Stop SMS from reaching inbox |
+| **Contact Check** | Only allow known senders |
+| **Whitelist** | Allow specific numbers not in contacts |
+| **Default SMS App** | Required by Android for full control |
+
+### SMS Blocking Flow
+
+```
+Incoming SMS
+    ↓
+SmsReceiver (BroadcastReceiver, priority 999)
+    ↓
+Check: Is blocking enabled?
+    ↓ YES
+Normalize phone number
+    ↓
+Check: Is number in contacts?
+    ↓ NO
+Check: Is number in whitelist?
+    ↓ NO
+BLOCK: abortBroadcast() + log to database
+```
+
+---
+
 ## 🏗️ Architecture
 
 - **Language**: Kotlin
@@ -104,24 +173,6 @@ app/src/main/java/com/smsblocker/
 ### Why Default SMS App?
 
 Android requires apps to be the default SMS handler to intercept and block messages. This is a security feature. The app will prompt you to set it as default on first launch.
-
-## 🔄 SMS Blocking Flow
-
-```
-Incoming SMS
-    ↓
-SmsReceiver (BroadcastReceiver, priority 999)
-    ↓
-Check: Is blocking enabled?
-    ↓ YES
-Normalize phone number
-    ↓
-Check: Is number in contacts?
-    ↓ NO
-Check: Is number in whitelist?
-    ↓ NO
-BLOCK: abortBroadcast() + log to database
-```
 
 ## 🔒 Privacy & Security
 
