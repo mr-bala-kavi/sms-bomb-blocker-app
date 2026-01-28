@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#00D9FF</color>
+    <color name="accent_dark">#00A6C2</color>
+    <color name="background">#0D1B2A</color>
+    <color name="blocked">#E53935</color>
+    <color name="error">#F44336</color>
+    <color name="on_surface">#E0E0E0</color>
+    <color name="primary">#1E3A5F</color>
+    <color name="primary_dark">#0D1B2A</color>
+    <color name="primary_light">#3D5A80</color>
+    <color name="success">#4CAF50</color>
+    <color name="surface">#1B2838</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="warning">#FF9800</color>
+    <string name="about">About</string>
+    <string name="add_to_whitelist">Add to Whitelist</string>
+    <string name="app_name">SMS Bomb Blocker</string>
+    <string name="blocked_log">Blocked Messages Log</string>
+    <string name="blocked_messages_count">Blocked Messages</string>
+    <string name="blocking_disabled">SMS Blocking Disabled</string>
+    <string name="blocking_enabled">SMS Blocking Enabled</string>
+    <string name="cancel">Cancel</string>
+    <string name="clear_log">Clear Log</string>
+    <string name="default_sms_explanation">To block SMS messages, this app must be set as your default SMS app. Your existing messages will remain accessible.</string>
+    <string name="enter_phone_number">Enter phone number</string>
+    <string name="grant_permissions">Grant Permissions</string>
+    <string name="no_blocked_messages">No blocked messages yet</string>
+    <string name="ok">OK</string>
+    <string name="permission_contacts">Contact permission is needed to check if SMS senders are in your contacts.</string>
+    <string name="permission_required">Permissions Required</string>
+    <string name="permission_sms">SMS permission is needed to intercept and block unwanted messages.</string>
+    <string name="privacy_note">Privacy: This app works completely offline. No data is ever uploaded or shared.</string>
+    <string name="remove_from_whitelist">Remove</string>
+    <string name="set_default_sms">Set as Default SMS App</string>
+    <string name="settings">Settings</string>
+    <string name="toggle_blocking">Toggle SMS Blocking</string>
+    <string name="whitelist">Whitelist</string>
+    <string name="whitelist_empty">No whitelisted numbers</string>
+    <style name="Theme.SmsBombBlocker" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/primary</item>
+        <item name="android:colorPrimaryDark">@color/primary_dark</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/primary_dark</item>
+    </style>
+</resources>

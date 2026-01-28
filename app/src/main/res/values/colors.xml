@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors - Deep Blue Theme -->
+    <color name="primary">#1E3A5F</color>
+    <color name="primary_dark">#0D1B2A</color>
+    <color name="primary_light">#3D5A80</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent">#00D9FF</color>
+    <color name="accent_dark">#00A6C2</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="blocked">#E53935</color>
+    
+    <!-- Neutrals -->
+    <color name="background">#0D1B2A</color>
+    <color name="surface">#1B2838</color>
+    <color name="on_surface">#E0E0E0</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+</resources>

@@ -1,0 +1,477 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:10:1-123:12
+INJECTED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:10:1-123:12
+INJECTED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:10:1-123:12
+INJECTED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:10:1-123:12
+MERGED from [androidx.navigation:navigation-common:2.7.6] C:\Users\VICTUS\.gradle\caches\transforms-3\79d2cf1c4dfd72cab41f74519ca9f08e\transformed\navigation-common-2.7.6\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] C:\Users\VICTUS\.gradle\caches\transforms-3\666b1c44f39e17184e7c2ad61bacd14f\transformed\navigation-runtime-2.7.6\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] C:\Users\VICTUS\.gradle\caches\transforms-3\3412b54192bdd6ac91805dd4e97be292\transformed\navigation-common-ktx-2.7.6\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] C:\Users\VICTUS\.gradle\caches\transforms-3\c509141ace90c6cd6bd76642cfe2cf8f\transformed\navigation-runtime-ktx-2.7.6\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.7.6] C:\Users\VICTUS\.gradle\caches\transforms-3\57966fc7f3351e99741d14917aa11fea\transformed\jetified-navigation-compose-2.7.6\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3:1.1.2] C:\Users\VICTUS\.gradle\caches\transforms-3\fa4f3e8becf8b381fc6020f583d98651\transformed\jetified-material3-1.1.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\VICTUS\.gradle\caches\transforms-3\8f715354a5b43297bc24fa5b140b3d96\transformed\jetified-activity-1.8.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\VICTUS\.gradle\caches\transforms-3\e633c2dce2f7e8d74836e9ae7e2855e4\transformed\jetified-activity-ktx-1.8.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\4715c5181a452c4c5ff4dcd9d62110de\transformed\jetified-material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\a65124893a72587784a6204b6f7c1d4d\transformed\jetified-material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\c2c5de9be131756ae651050c7d4a6696\transformed\jetified-material-icons-extended-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\4c02e4a05b4f03a7da302b47accb1a07\transformed\jetified-material-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\2da3467f85c763ec8d473de974ccc668\transformed\jetified-animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\b25aed9d4c6d0e6abaebbb65ef16c4cd\transformed\jetified-animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\168f5b709a6fe82ed6b292914452cc79\transformed\jetified-foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\b53de5814a5186e413f178c8fac06b55\transformed\jetified-foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\742f0ad2a63e1c4527191871deb9e20f\transformed\jetified-ui-tooling-data-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\36863ded5137c77356184fdceb9601f3\transformed\jetified-ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\4c404c192c36f93143bfd454b4ca2a1b\transformed\jetified-ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\a976af19fcfa6852bc6ff8a206477a97\transformed\jetified-ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\48368d5fceacdaacec4a006ce1b7df7a\transformed\jetified-ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\65f479ebd16534b267babecb853359a1\transformed\jetified-ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\d9e14e81ae68c1661dab6cea48a19499\transformed\jetified-ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\3250fdd88bc296fd924c4413237d7fe2\transformed\jetified-ui-test-manifest-1.6.0\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\e820cb24f75e2def649497c105352b7c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\VICTUS\.gradle\caches\transforms-3\f20b9a0e0744f565f6862a804b9013fc\transformed\jetified-activity-compose-1.8.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\8029530e5c7e6185df1b47e16847747a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\b7cb16bd355c43e9583fd75d0fd2d988\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\3dfeffd36e8b2cb5f39020000d0e42ba\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\VICTUS\.gradle\caches\transforms-3\80518b1731c6c30a6a3ce7b66bbdd0c5\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\VICTUS\.gradle\caches\transforms-3\f2bb21b5b14d125e13eb7eb78912ebec\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\9bfb9ca7f177fd23ccbc4ec11980b101\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\720c3760f21cbaf6c552fe7475412d40\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\27fffcffbc8070378c9ce31fe8f59dec\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\56a17571f823274c2af15e7dde5c3b9a\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\d5396f267adaa80edaafe56511b4f610\transformed\jetified-lifecycle-runtime-compose-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\c72f2cb4d995b15668b3fa81e82fa826\transformed\jetified-lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\ff975c70d2a31eb9eb9064888ffccbfb\transformed\jetified-lifecycle-viewmodel-compose-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\6eac02a74a1d293ea22df96f304a44d4\transformed\jetified-ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\02630f3686c073eb74136d30a13217f4\transformed\jetified-autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\d80066e4cf27c129a6c9581dfe0108ee\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\df43b61ba79d2c289ab6b5cb91d53117\transformed\jetified-core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\VICTUS\.gradle\caches\transforms-3\c2cd43fde83dd9a1a88da93eb036147e\transformed\room-runtime-2.6.1\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\VICTUS\.gradle\caches\transforms-3\95455f70ad4d046392c02d3ddb5ec84d\transformed\jetified-room-ktx-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\ad2c925f85b86174027a08e5c7843ccc\transformed\jetified-datastore-preferences-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\VICTUS\.gradle\caches\transforms-3\6295552184921b12935fe6393906872f\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\VICTUS\.gradle\caches\transforms-3\6728ff84a12097cb2075f97adb509f3b\transformed\sqlite-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\181ffe015922b71b5a91cd4735bcb6d2\transformed\jetified-datastore-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\28c45133a6d0a525005ec63478490a0e\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\01b4eafd92c8a9fdc42754c981bcefe3\transformed\jetified-runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\1395c408a66896df31b7716abaddeed5\transformed\jetified-runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\VICTUS\.gradle\caches\transforms-3\a0835ad7926116dcf20a15fc6788c535\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\VICTUS\.gradle\caches\transforms-3\252b688098bf2657d782684bf6b37c73\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\e8f2c38cd6e73cda19871c5f58318395\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\VICTUS\.gradle\caches\transforms-3\9c74922c0ce8d7c56df857f81c0ccd9c\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\a93d92ae733c1960a81d2a7f6103ac51\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+	package
+		INJECTED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:11:5-51
+	android:versionCode
+		INJECTED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:10:11-69
+uses-permission#android.permission.RECEIVE_SMS
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:14:5-70
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:14:22-67
+uses-permission#android.permission.READ_SMS
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:15:5-67
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:15:22-64
+uses-permission#android.permission.SEND_SMS
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:16:5-67
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:16:22-64
+uses-permission#android.permission.READ_CONTACTS
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:19:5-72
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:19:22-69
+uses-permission#android.permission.RECEIVE_MMS
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:22:5-70
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:22:22-67
+uses-permission#android.permission.RECEIVE_WAP_PUSH
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:23:5-75
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:23:22-72
+application
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:30:5-121:19
+INJECTED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:30:5-121:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\3250fdd88bc296fd924c4413237d7fe2\transformed\jetified-ui-test-manifest-1.6.0\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\3250fdd88bc296fd924c4413237d7fe2\transformed\jetified-ui-test-manifest-1.6.0\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\e820cb24f75e2def649497c105352b7c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\e820cb24f75e2def649497c105352b7c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\8029530e5c7e6185df1b47e16847747a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\8029530e5c7e6185df1b47e16847747a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\b7cb16bd355c43e9583fd75d0fd2d988\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\b7cb16bd355c43e9583fd75d0fd2d988\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\VICTUS\.gradle\caches\transforms-3\c2cd43fde83dd9a1a88da93eb036147e\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\VICTUS\.gradle\caches\transforms-3\c2cd43fde83dd9a1a88da93eb036147e\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\VICTUS\.gradle\caches\transforms-3\a0835ad7926116dcf20a15fc6788c535\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\VICTUS\.gradle\caches\transforms-3\a0835ad7926116dcf20a15fc6788c535\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\VICTUS\.gradle\caches\transforms-3\9c74922c0ce8d7c56df857f81c0ccd9c\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\VICTUS\.gradle\caches\transforms-3\9c74922c0ce8d7c56df857f81c0ccd9c\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:38:9-35
+	android:label
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:36:9-41
+	android:fullBackupContent
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:34:9-42
+	android:roundIcon
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:37:9-54
+	tools:targetApi
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:40:9-29
+	android:icon
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:35:9-43
+	android:allowBackup
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:32:9-36
+	android:theme
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:39:9-52
+	android:dataExtractionRules
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:33:9-65
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:31:9-42
+activity#com.smsblocker.MainActivity
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:43:9-51:20
+	android:exported
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:45:13-36
+	android:theme
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:46:13-56
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:44:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:47:13-50:29
+action#android.intent.action.MAIN
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:48:17-69
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:48:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:49:17-77
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:49:27-74
+activity#com.smsblocker.ui.ComposeSmsActivity
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:57:9-70:20
+	android:exported
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:59:13-36
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:58:13-50
+intent-filter#action:name:android.intent.action.SEND+action:name:android.intent.action.SENDTO+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:scheme:mms+data:scheme:mmsto+data:scheme:sms+data:scheme:smsto
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:60:13-69:29
+action#android.intent.action.SEND
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:61:17-69
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:61:25-66
+action#android.intent.action.SENDTO
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:62:17-71
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:62:25-68
+category#android.intent.category.DEFAULT
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:63:17-76
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:63:27-73
+category#android.intent.category.BROWSABLE
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:64:17-78
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:64:27-75
+data
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:65:17-46
+	android:scheme
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:65:23-43
+	android:mimeType
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:99:23-73
+receiver#com.smsblocker.receiver.SmsReceiver
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:77:9-88:20
+	android:exported
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:79:13-36
+	android:permission
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:80:13-66
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:78:13-49
+intent-filter#action:name:android.provider.Telephony.SMS_RECEIVED
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:81:13-83:29
+	android:priority
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:81:28-50
+action#android.provider.Telephony.SMS_RECEIVED
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:82:17-82
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:82:25-79
+intent-filter#action:name:android.provider.Telephony.SMS_DELIVER
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:85:13-87:29
+action#android.provider.Telephony.SMS_DELIVER
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:86:17-81
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:86:25-78
+receiver#com.smsblocker.receiver.MmsReceiver
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:93:9-101:20
+	android:exported
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:95:13-36
+	android:permission
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:96:13-71
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:94:13-49
+intent-filter#action:name:android.provider.Telephony.WAP_PUSH_DELIVER+data:mimeType:application/vnd.wap.mms-message
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:97:13-100:29
+action#android.provider.Telephony.WAP_PUSH_DELIVER
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:98:17-86
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:98:25-83
+service#com.smsblocker.service.HeadlessSmsSendService
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:107:9-119:19
+	android:exported
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:109:13-36
+	android:permission
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:110:13-77
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:108:13-59
+intent-filter#action:name:android.intent.action.RESPOND_VIA_MESSAGE+category:name:android.intent.category.DEFAULT+data:scheme:mms+data:scheme:mmsto+data:scheme:sms+data:scheme:smsto
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:111:13-118:29
+action#android.intent.action.RESPOND_VIA_MESSAGE
+ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:112:17-84
+	android:name
+		ADDED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml:112:25-81
+uses-sdk
+INJECTED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml
+INJECTED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-common:2.7.6] C:\Users\VICTUS\.gradle\caches\transforms-3\79d2cf1c4dfd72cab41f74519ca9f08e\transformed\navigation-common-2.7.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.6] C:\Users\VICTUS\.gradle\caches\transforms-3\79d2cf1c4dfd72cab41f74519ca9f08e\transformed\navigation-common-2.7.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] C:\Users\VICTUS\.gradle\caches\transforms-3\666b1c44f39e17184e7c2ad61bacd14f\transformed\navigation-runtime-2.7.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] C:\Users\VICTUS\.gradle\caches\transforms-3\666b1c44f39e17184e7c2ad61bacd14f\transformed\navigation-runtime-2.7.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] C:\Users\VICTUS\.gradle\caches\transforms-3\3412b54192bdd6ac91805dd4e97be292\transformed\navigation-common-ktx-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] C:\Users\VICTUS\.gradle\caches\transforms-3\3412b54192bdd6ac91805dd4e97be292\transformed\navigation-common-ktx-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] C:\Users\VICTUS\.gradle\caches\transforms-3\c509141ace90c6cd6bd76642cfe2cf8f\transformed\navigation-runtime-ktx-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] C:\Users\VICTUS\.gradle\caches\transforms-3\c509141ace90c6cd6bd76642cfe2cf8f\transformed\navigation-runtime-ktx-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.6] C:\Users\VICTUS\.gradle\caches\transforms-3\57966fc7f3351e99741d14917aa11fea\transformed\jetified-navigation-compose-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.6] C:\Users\VICTUS\.gradle\caches\transforms-3\57966fc7f3351e99741d14917aa11fea\transformed\jetified-navigation-compose-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3:1.1.2] C:\Users\VICTUS\.gradle\caches\transforms-3\fa4f3e8becf8b381fc6020f583d98651\transformed\jetified-material3-1.1.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3:1.1.2] C:\Users\VICTUS\.gradle\caches\transforms-3\fa4f3e8becf8b381fc6020f583d98651\transformed\jetified-material3-1.1.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\VICTUS\.gradle\caches\transforms-3\8f715354a5b43297bc24fa5b140b3d96\transformed\jetified-activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\VICTUS\.gradle\caches\transforms-3\8f715354a5b43297bc24fa5b140b3d96\transformed\jetified-activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\VICTUS\.gradle\caches\transforms-3\e633c2dce2f7e8d74836e9ae7e2855e4\transformed\jetified-activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\VICTUS\.gradle\caches\transforms-3\e633c2dce2f7e8d74836e9ae7e2855e4\transformed\jetified-activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\4715c5181a452c4c5ff4dcd9d62110de\transformed\jetified-material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\4715c5181a452c4c5ff4dcd9d62110de\transformed\jetified-material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\a65124893a72587784a6204b6f7c1d4d\transformed\jetified-material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\a65124893a72587784a6204b6f7c1d4d\transformed\jetified-material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\c2c5de9be131756ae651050c7d4a6696\transformed\jetified-material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\c2c5de9be131756ae651050c7d4a6696\transformed\jetified-material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\4c02e4a05b4f03a7da302b47accb1a07\transformed\jetified-material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\4c02e4a05b4f03a7da302b47accb1a07\transformed\jetified-material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\2da3467f85c763ec8d473de974ccc668\transformed\jetified-animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\2da3467f85c763ec8d473de974ccc668\transformed\jetified-animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\b25aed9d4c6d0e6abaebbb65ef16c4cd\transformed\jetified-animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\b25aed9d4c6d0e6abaebbb65ef16c4cd\transformed\jetified-animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\168f5b709a6fe82ed6b292914452cc79\transformed\jetified-foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\168f5b709a6fe82ed6b292914452cc79\transformed\jetified-foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\b53de5814a5186e413f178c8fac06b55\transformed\jetified-foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\b53de5814a5186e413f178c8fac06b55\transformed\jetified-foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\742f0ad2a63e1c4527191871deb9e20f\transformed\jetified-ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\742f0ad2a63e1c4527191871deb9e20f\transformed\jetified-ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\36863ded5137c77356184fdceb9601f3\transformed\jetified-ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\36863ded5137c77356184fdceb9601f3\transformed\jetified-ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\4c404c192c36f93143bfd454b4ca2a1b\transformed\jetified-ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\4c404c192c36f93143bfd454b4ca2a1b\transformed\jetified-ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\a976af19fcfa6852bc6ff8a206477a97\transformed\jetified-ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\a976af19fcfa6852bc6ff8a206477a97\transformed\jetified-ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\48368d5fceacdaacec4a006ce1b7df7a\transformed\jetified-ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\48368d5fceacdaacec4a006ce1b7df7a\transformed\jetified-ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\65f479ebd16534b267babecb853359a1\transformed\jetified-ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\65f479ebd16534b267babecb853359a1\transformed\jetified-ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\d9e14e81ae68c1661dab6cea48a19499\transformed\jetified-ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\d9e14e81ae68c1661dab6cea48a19499\transformed\jetified-ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\3250fdd88bc296fd924c4413237d7fe2\transformed\jetified-ui-test-manifest-1.6.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\3250fdd88bc296fd924c4413237d7fe2\transformed\jetified-ui-test-manifest-1.6.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\e820cb24f75e2def649497c105352b7c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\e820cb24f75e2def649497c105352b7c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\VICTUS\.gradle\caches\transforms-3\f20b9a0e0744f565f6862a804b9013fc\transformed\jetified-activity-compose-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\VICTUS\.gradle\caches\transforms-3\f20b9a0e0744f565f6862a804b9013fc\transformed\jetified-activity-compose-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\8029530e5c7e6185df1b47e16847747a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\8029530e5c7e6185df1b47e16847747a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\b7cb16bd355c43e9583fd75d0fd2d988\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\b7cb16bd355c43e9583fd75d0fd2d988\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\3dfeffd36e8b2cb5f39020000d0e42ba\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\3dfeffd36e8b2cb5f39020000d0e42ba\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\VICTUS\.gradle\caches\transforms-3\80518b1731c6c30a6a3ce7b66bbdd0c5\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\VICTUS\.gradle\caches\transforms-3\80518b1731c6c30a6a3ce7b66bbdd0c5\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\VICTUS\.gradle\caches\transforms-3\f2bb21b5b14d125e13eb7eb78912ebec\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\VICTUS\.gradle\caches\transforms-3\f2bb21b5b14d125e13eb7eb78912ebec\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\9bfb9ca7f177fd23ccbc4ec11980b101\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\9bfb9ca7f177fd23ccbc4ec11980b101\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\720c3760f21cbaf6c552fe7475412d40\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\720c3760f21cbaf6c552fe7475412d40\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\27fffcffbc8070378c9ce31fe8f59dec\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\27fffcffbc8070378c9ce31fe8f59dec\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\56a17571f823274c2af15e7dde5c3b9a\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\56a17571f823274c2af15e7dde5c3b9a\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\d5396f267adaa80edaafe56511b4f610\transformed\jetified-lifecycle-runtime-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\d5396f267adaa80edaafe56511b4f610\transformed\jetified-lifecycle-runtime-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\c72f2cb4d995b15668b3fa81e82fa826\transformed\jetified-lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\c72f2cb4d995b15668b3fa81e82fa826\transformed\jetified-lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\ff975c70d2a31eb9eb9064888ffccbfb\transformed\jetified-lifecycle-viewmodel-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\ff975c70d2a31eb9eb9064888ffccbfb\transformed\jetified-lifecycle-viewmodel-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\6eac02a74a1d293ea22df96f304a44d4\transformed\jetified-ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\6eac02a74a1d293ea22df96f304a44d4\transformed\jetified-ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\02630f3686c073eb74136d30a13217f4\transformed\jetified-autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\02630f3686c073eb74136d30a13217f4\transformed\jetified-autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\d80066e4cf27c129a6c9581dfe0108ee\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\d80066e4cf27c129a6c9581dfe0108ee\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\df43b61ba79d2c289ab6b5cb91d53117\transformed\jetified-core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\df43b61ba79d2c289ab6b5cb91d53117\transformed\jetified-core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\VICTUS\.gradle\caches\transforms-3\c2cd43fde83dd9a1a88da93eb036147e\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\VICTUS\.gradle\caches\transforms-3\c2cd43fde83dd9a1a88da93eb036147e\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\VICTUS\.gradle\caches\transforms-3\95455f70ad4d046392c02d3ddb5ec84d\transformed\jetified-room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\VICTUS\.gradle\caches\transforms-3\95455f70ad4d046392c02d3ddb5ec84d\transformed\jetified-room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\ad2c925f85b86174027a08e5c7843ccc\transformed\jetified-datastore-preferences-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.datastore:datastore-preferences:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\ad2c925f85b86174027a08e5c7843ccc\transformed\jetified-datastore-preferences-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\VICTUS\.gradle\caches\transforms-3\6295552184921b12935fe6393906872f\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\VICTUS\.gradle\caches\transforms-3\6295552184921b12935fe6393906872f\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\VICTUS\.gradle\caches\transforms-3\6728ff84a12097cb2075f97adb509f3b\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\VICTUS\.gradle\caches\transforms-3\6728ff84a12097cb2075f97adb509f3b\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\181ffe015922b71b5a91cd4735bcb6d2\transformed\jetified-datastore-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.datastore:datastore:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\181ffe015922b71b5a91cd4735bcb6d2\transformed\jetified-datastore-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\28c45133a6d0a525005ec63478490a0e\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\28c45133a6d0a525005ec63478490a0e\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\01b4eafd92c8a9fdc42754c981bcefe3\transformed\jetified-runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\01b4eafd92c8a9fdc42754c981bcefe3\transformed\jetified-runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\1395c408a66896df31b7716abaddeed5\transformed\jetified-runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\1395c408a66896df31b7716abaddeed5\transformed\jetified-runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\VICTUS\.gradle\caches\transforms-3\a0835ad7926116dcf20a15fc6788c535\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\VICTUS\.gradle\caches\transforms-3\a0835ad7926116dcf20a15fc6788c535\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\VICTUS\.gradle\caches\transforms-3\252b688098bf2657d782684bf6b37c73\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\VICTUS\.gradle\caches\transforms-3\252b688098bf2657d782684bf6b37c73\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\e8f2c38cd6e73cda19871c5f58318395\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\e8f2c38cd6e73cda19871c5f58318395\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\VICTUS\.gradle\caches\transforms-3\9c74922c0ce8d7c56df857f81c0ccd9c\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\VICTUS\.gradle\caches\transforms-3\9c74922c0ce8d7c56df857f81c0ccd9c\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\a93d92ae733c1960a81d2a7f6103ac51\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\VICTUS\.gradle\caches\transforms-3\a93d92ae733c1960a81d2a7f6103ac51\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+	android:targetSdkVersion
+		INJECTED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\sms-bomb-blocker-app\app\src\main\AndroidManifest.xml
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\3250fdd88bc296fd924c4413237d7fe2\transformed\jetified-ui-test-manifest-1.6.0\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\3250fdd88bc296fd924c4413237d7fe2\transformed\jetified-ui-test-manifest-1.6.0\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\3250fdd88bc296fd924c4413237d7fe2\transformed\jetified-ui-test-manifest-1.6.0\AndroidManifest.xml:24:13-63
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\e820cb24f75e2def649497c105352b7c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\e820cb24f75e2def649497c105352b7c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.0] C:\Users\VICTUS\.gradle\caches\transforms-3\e820cb24f75e2def649497c105352b7c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\8029530e5c7e6185df1b47e16847747a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\b7cb16bd355c43e9583fd75d0fd2d988\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\b7cb16bd355c43e9583fd75d0fd2d988\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\VICTUS\.gradle\caches\transforms-3\9c74922c0ce8d7c56df857f81c0ccd9c\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\VICTUS\.gradle\caches\transforms-3\9c74922c0ce8d7c56df857f81c0ccd9c\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\8029530e5c7e6185df1b47e16847747a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\8029530e5c7e6185df1b47e16847747a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\8029530e5c7e6185df1b47e16847747a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\8029530e5c7e6185df1b47e16847747a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\8029530e5c7e6185df1b47e16847747a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\8029530e5c7e6185df1b47e16847747a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\8029530e5c7e6185df1b47e16847747a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\b7cb16bd355c43e9583fd75d0fd2d988\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\b7cb16bd355c43e9583fd75d0fd2d988\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\VICTUS\.gradle\caches\transforms-3\b7cb16bd355c43e9583fd75d0fd2d988\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.smsblocker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.smsblocker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\VICTUS\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\VICTUS\.gradle\caches\transforms-3\c2cd43fde83dd9a1a88da93eb036147e\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\VICTUS\.gradle\caches\transforms-3\c2cd43fde83dd9a1a88da93eb036147e\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\VICTUS\.gradle\caches\transforms-3\c2cd43fde83dd9a1a88da93eb036147e\transformed\room-runtime-2.6.1\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\VICTUS\.gradle\caches\transforms-3\c2cd43fde83dd9a1a88da93eb036147e\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\VICTUS\.gradle\caches\transforms-3\c2cd43fde83dd9a1a88da93eb036147e\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\VICTUS\.gradle\caches\transforms-3\5eac9415e8d6b763c24d366ea5a248f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92

@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">SMS Bomb Blocker</string>
+    
+    <!-- Main Screen -->
+    <string name="blocking_enabled">SMS Blocking Enabled</string>
+    <string name="blocking_disabled">SMS Blocking Disabled</string>
+    <string name="blocked_messages_count">Blocked Messages</string>
+    <string name="toggle_blocking">Toggle SMS Blocking</string>
+    
+    <!-- Whitelist -->
+    <string name="whitelist">Whitelist</string>
+    <string name="add_to_whitelist">Add to Whitelist</string>
+    <string name="remove_from_whitelist">Remove</string>
+    <string name="enter_phone_number">Enter phone number</string>
+    <string name="whitelist_empty">No whitelisted numbers</string>
+    
+    <!-- Permissions -->
+    <string name="permission_required">Permissions Required</string>
+    <string name="permission_contacts">Contact permission is needed to check if SMS senders are in your contacts.</string>
+    <string name="permission_sms">SMS permission is needed to intercept and block unwanted messages.</string>
+    <string name="grant_permissions">Grant Permissions</string>
+    
+    <!-- Default SMS App -->
+    <string name="set_default_sms">Set as Default SMS App</string>
+    <string name="default_sms_explanation">To block SMS messages, this app must be set as your default SMS app. Your existing messages will remain accessible.</string>
+    
+    <!-- Blocked Log -->
+    <string name="blocked_log">Blocked Messages Log</string>
+    <string name="clear_log">Clear Log</string>
+    <string name="no_blocked_messages">No blocked messages yet</string>
+    
+    <!-- General -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="settings">Settings</string>
+    <string name="about">About</string>
+    <string name="privacy_note">Privacy: This app works completely offline. No data is ever uploaded or shared.</string>
+</resources>
